@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="tr" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Yüksel's Garage | Furkan Yüksel Akyüz</title>
+  <meta name="description" content="Furkan Yüksel Akyüz - Yüksel's Garage kişisel Dream Garage sayfası." />
+
+  <!-- Yazı Tipleri (İnternet yoksa sistem fontlarına geçiş yapar) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500;700&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <!-- ========== MİNİMAL ÜST BAR ========== -->
+  <header class="topbar">
+    <div class="container topbar-inner">
+      <a href="#top" class="brand" aria-label="Yüksel's Garage">
+        <span class="brand-badge">YG</span>
+        <span class="brand-text">Yüksel's <span>Garage</span></span>
+      </a>
+
+      <button class="icon-btn" id="themeToggle" type="button" aria-label="Temayı değiştir" title="Koyu / Açık Tema">
+        <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <circle cx="12" cy="12" r="4"></circle>
+          <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"></path>
+        </svg>
+        <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+        </svg>
+      </button>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- ========== PROFİL & HAKKIMDA ========== -->
+    <section class="profile-section">
+      <div class="container">
+        <div class="profile-card">
+          <div class="profile-photo-wrap">
+            <img src="images/profile.jpg" alt="Furkan Yüksel Akyüz" class="profile-photo" />
+          </div>
+
+          <div class="profile-info">
+            <p class="site-label">Yüksel's Garage</p>
+            <h1>Furkan Yüksel <span>Akyüz</span></h1>
+            <p class="profile-bio">20 yaşında &bull; Bilgisayar Mühendisi &amp; Otomobil Tutkunu</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== DREAM GARAGE ========== -->
+    <section class="garage-section" id="dream-garage">
+      <div class="container">
+        <div class="section-head">
+          <h2>Dream Garage</h2>
+          <p>Detay ve karakter açıklaması için araca tıkla.</p>
+        </div>
+
+        <!-- Araç kartları cars.js üzerinden main.js ile eklenir -->
+        <div class="car-grid" id="carGrid"></div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ========== ALT BİLGİ ========== -->
+  <footer class="footer">
+    <div class="container footer-inner">
+      <span><strong>Yüksel's Garage</strong> &bull; Furkan Yüksel Akyüz</span>
+      <span>&copy; 2026</span>
+    </div>
+  </footer>
+
+  <script src="js/cars.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
